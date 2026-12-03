@@ -1,0 +1,365 @@
+
+/* ---------- COLOR PALETTE ---------- */
+
+:root {
+    --brand-red: #c8102e;
+    --dark-red: #a30d25;
+    --baby-pink: #f6d5da;
+    --blush: #fff5f6;
+    --white: #ffffff;
+    --black: #212121;
+    --gray: #666666;
+    --border-color: #e8e8e8;
+
+    /* Customize Bulma's primary color */
+    --bulma-primary-h: 350deg;
+    --bulma-primary-s: 85%;
+    --bulma-primary-l: 42%;
+}
+
+/* ---------- GENERAL STYLING ---------- */
+
+body {
+    background-color: #faf9f8;
+    color: var(--black);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+.title {
+    color: var(--black);
+}
+
+.subtitle {
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+.box {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* ---------- HEADER ---------- */
+
+.site-header {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border-color);
+    padding: 20px 24px;
+}
+
+.brand {
+    color: var(--brand-red);
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: -1.5px;
+}
+
+.secure-checkout {
+    font-size: 13px;
+    color: var(--gray);
+    font-weight: 600;
+}
+
+/* ---------- CHECKOUT PROGRESS ---------- */
+
+.breadcrumb {
+    margin-bottom: 40px !important;
+}
+
+.breadcrumb li span {
+    padding: 0 15px;
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.breadcrumb li.is-active span {
+    color: var(--brand-red);
+    font-weight: bold;
+}
+
+/* ---------- PAGE HEADING ---------- */
+
+.page-heading {
+    margin-bottom: 32px;
+}
+
+.page-heading .title {
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+/* ---------- PRODUCT ITEMS ---------- */
+
+.product {
+    padding: 24px 0;
+}
+
+.product + .product {
+    border-top: 1px solid var(--border-color);
+    margin-top: 0;
+}
+
+.product:last-child {
+    padding-bottom: 0;
+}
+
+.product-image {
+    width: 145px;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.25s ease;
+}
+
+.product-image:hover {
+    transform: scale(1.03);
+}
+
+.product .title {
+    font-size: 17px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.product p {
+    font-size: 14px;
+    color: var(--gray);
+    margin-bottom: 4px;
+}
+
+.product .product-price {
+    color: var(--black);
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.quantity {
+    border-color: var(--border-color);
+}
+
+.remove-item {
+    color: var(--gray);
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.remove-item:hover {
+    color: var(--brand-red);
+}
+
+/* ---------- SHIPPING AND PAYMENT ---------- */
+
+.box p {
+    line-height: 1.7;
+}
+
+.tag.is-success.is-light {
+    background-color: var(--blush);
+    color: var(--dark-red);
+}
+
+hr {
+    background-color: var(--border-color);
+    height: 1px;
+}
+
+/* ---------- ORDER SUMMARY ---------- */
+
+.order-summary {
+    background-color: var(--blush);
+    border: 1px solid var(--baby-pink);
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.summary-row.total {
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.checkout-note {
+    font-size: 12px;
+    color: var(--gray);
+    text-align: center;
+    margin-top: 16px;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.button.is-primary {
+    background-color: var(--brand-red);
+    border-color: transparent;
+    color: var(--white);
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.button.is-primary:hover {
+    background-color: var(--dark-red);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(200, 16, 46, 0.2);
+}
+
+.button.is-primary:active {
+    transform: translateY(0);
+}
+
+/* ---------- ADDITIONAL INFORMATION ---------- */
+
+.benefits {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ---------- ORDER CONFIRMATION ---------- */
+
+.confirmation-banner {
+    background-color: var(--blush);
+    border: 1px solid var(--baby-pink);
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.confirmation-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 20px;
+    background-color: var(--baby-pink);
+    color: var(--brand-red);
+    border-radius: 50%;
+}
+
+.confirmation-banner .title {
+    margin-bottom: 24px;
+}
+
+.confirmation-banner .subtitle {
+    margin-bottom: 12px;
+}
+
+.confirmation-banner p {
+    color: var(--gray);
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+    background-color: var(--blush);
+    border-top: 1px solid var(--baby-pink);
+    padding: 32px 20px;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.footer .has-text-weight-semibold {
+    color: var(--brand-red);
+    font-size: 20px;
+}
+
+/* ---------- ACCESSIBILITY ---------- */
+
+:focus-visible {
+    outline: 3px solid var(--brand-red);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* ---------- DESKTOP LAYOUT ---------- */
+
+@media screen and (min-width: 1024px) {
+    .order-summary {
+        position: sticky;
+        top: 24px;
+        z-index: 1;
+    }
+}
+
+/* ---------- MOBILE LAYOUT ---------- */
+
+@media screen and (max-width: 768px) {
+    .section {
+        padding: 24px 16px;
+    }
+
+    .site-header {
+        padding: 16px;
+    }
+
+    .brand {
+        font-size: 24px;
+    }
+
+    .secure-checkout {
+        font-size: 11px;
+    }
+
+    .box {
+        padding: 20px;
+    }
+
+    .breadcrumb li span {
+        padding: 0 8px;
+        font-size: 12px;
+    }
+
+    .page-heading .title {
+        font-size: 28px;
+    }
+
+    .product-image {
+        width: 100px;
+        height: 130px;
+    }
+
+    .product .title {
+        font-size: 15px;
+    }
+
+    .product .media-left {
+        margin-right: 12px;
+    }
+
+    .product .media-content {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .product .field.is-grouped {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .summary-row.total {
+        font-size: 19px;
+    }
+}
